@@ -1,0 +1,18 @@
+# Secrets and private configuration
+.env
+*.env
+secrets/
+credentials/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
